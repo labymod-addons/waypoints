@@ -17,10 +17,12 @@ package net.labymod.addons.waypoints.core.waypoint;
 
 import net.labymod.addons.waypoints.waypoint.Waypoint;
 import net.labymod.addons.waypoints.waypoint.WaypointMeta;
+import net.labymod.api.client.gui.lss.property.annotation.AutoWidget;
 import net.labymod.api.client.gui.screen.Parent;
 import net.labymod.api.client.gui.screen.widget.widgets.renderer.IconWidget;
 import net.labymod.api.util.bounds.ModifyReason;
 
+@AutoWidget
 public class WaypointIndicatorWidget extends IconWidget {
 
   private final Waypoint waypoint;
