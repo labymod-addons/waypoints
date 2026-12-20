@@ -32,6 +32,17 @@ labyMod {
     }
 }
 
+// DEV ONLY, not committed: build against the API published to mavenLocal from the client branch.
+allprojects {
+    repositories { mavenLocal() }
+    configurations.all {
+        resolutionStrategy.dependencySubstitution {
+            substitute(module("net.labymod.labymod4:api"))
+                .using(module("net.labymod.labymod4:api:4.6.16-local-unknown"))
+        }
+    }
+}
+
 subprojects {
     plugins.apply("net.labymod.labygradle")
     plugins.apply("net.labymod.labygradle.addon")
